@@ -6,7 +6,7 @@ app = Flask(__name__)
 QA = [
     {"q": "paracetamol", "a": "Paracetamol is a common medicine used to reduce fever and relieve mild pain. Always follow the label or your doctor's advice for how much to take."},
     {"q": "ibuprofen", "a": "Ibuprofen is used for pain, fever and inflammation. It is usually taken with food. Check with a doctor or pharmacist if you have stomach, kidney or heart problems."},
-    {"q": "fever", "a": "For a fever, rest, drink plenty of fluids and monitor your temperature. See a doctor if it is very high or lasts more than 2-3 days."},
+    {"q": "fever", "a": "For a fever, if your body tempreature is higher than 99 degrees celsius consult a doctor. or else you are fine."},
     {"q": "headache", "a": "Rest, drink water and avoid screens for a while. If headaches are severe or frequent, please consult a doctor."},
     {"q": "cold", "a": "For a common cold, rest, warm fluids and steam inhalation can help. See a doctor if symptoms get worse or last more than a week."},
     {"q": "cough", "a": "Warm water, honey and rest can soothe a mild cough. See a doctor if it lasts more than 2 weeks or comes with breathing trouble."},
